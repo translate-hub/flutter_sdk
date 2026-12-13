@@ -1,3 +1,11 @@
+## 0.2.0
+
+* **Breaking:** `String.translate` now returns `String` instead of `String?`.
+  When no language is resolved or the key has no translation, it returns the
+  key itself rather than `null`. Code using `key.translate ?? fallback` still
+  compiles (the `??` is now dead code) but shows the key instead of the
+  fallback; pass the fallback text as the key or drop the `??`.
+
 ## 0.1.0
 
 * **Breaking:** `initialize` now takes a `TranslateHubConfig(ownerId, token)`
