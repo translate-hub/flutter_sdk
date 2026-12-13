@@ -46,4 +46,10 @@ void main() {
     expect(ltr.textDirection.name, 'ltr');
     expect(rtl.textDirection.name, 'rtl');
   });
+
+  group('String.translate', () {
+    test('returns the key itself before any translation is loaded', () {
+      expect('welcome_title'.translate, 'welcome_title');
+    });
+  });
 }

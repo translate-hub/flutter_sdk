@@ -41,7 +41,8 @@ await TranslateHub.shared.initialize(
 );
 
 // Read a value for the resolved language:
-final title = 'welcome_title'.translate ?? 'Welcome';
+// Falls back to the key itself when there is no translation.
+final title = 'welcome_title'.translate;
 
 // Switch language explicitly:
 TranslateHub.shared.pickLanguage('he');
